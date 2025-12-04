@@ -1,0 +1,41 @@
+.searchbar-container {
+  display: flex;
+  justify-content: space-between; /* pushes left and right sections apart */
+  align-items: center;            /* vertical alignment */
+  padding: 12px 20px;
+  background-color: #003032;
+  box-sizing: border-box;
+}
+
+/* Left side (input + search button) */
+.search-left {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+/* Right side (email + WhatsApp buttons) */
+.search-right {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* space between the buttons */
+}
+
+/* Example button styling */
+.email-button,
+.whatsapp-button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  background-color: #004f52;
+  transition: 0.2s;
+}
+
+.email-button:hover,
+.whatsapp-button:hover {
+  background-color: #00c7b5;
+  color: black;
+}
